@@ -29,3 +29,6 @@ sysinfo.txt
 Recordings/
 .DS_Store
 Thumbs.db
+native/build/
+cmake-build-*/
+skybolt/_skybolt_ref/

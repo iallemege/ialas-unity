@@ -1,8 +1,9 @@
-# IALAS Unity Template
+# IALAS
 
-固定翼 + 直升机气动植物，接到 Unity `Rigidbody` 上。姿态积分仍是 PhysX。
+固定翼 + 直升机气动植物。积分仍交给宿主刚体。
 
-Unity **2022.3.62f2**，Built-in Render Pipeline。不含任何游戏程序集、BepInEx 或 Harmony。
+- **Unity 2022.3.62f2**（Built-in）：本仓库可直接打开。
+- **Skybolt**：`native/` C 库 + `skybolt/` 引擎插件，见 [skybolt/README.md](skybolt/README.md)。
 
 ## 打开
 
@@ -61,16 +62,12 @@ ISA 密度由世界 Y 当海拔。风在 `AeroSettings.wind`。
 ## 布局
 
 ```
-Assets/IALAS/
-  Runtime/Aero      模拟书、极线叠加、ISA、质量
-  Runtime/Rotor     BEMT、桨叶统计
-  Runtime/Craft     固定翼 / 直升机 / FCS / 起落架 / 输入
-  Runtime/Sandbox   示例生成、HUD、相机
-  Editor            菜单
-  Samples           Playground 场景
+Assets/IALAS/     Unity 运行时（PhysX）
+native/          无引擎 C++ 核（C API）
+skybolt/         Skybolt 插件 + 示例实体 JSON
 ```
 
-力矩仍由 PhysX 积分。这不是合格的飞行手册模型：无弹性桨叶、无自由尾迹、无铰接挥舞。
+力矩仍由宿主刚体积分（Unity PhysX 或 Skybolt Bullet）。这不是合格的飞行手册模型：无弹性桨叶、无自由尾迹、无铰接挥舞。
 
 ## License
 

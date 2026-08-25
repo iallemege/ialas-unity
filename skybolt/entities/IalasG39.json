@@ -1,0 +1,27 @@
+{
+  "components": [
+    { "node": {} },
+    { "motion": {} },
+    { "controlInputs": {} },
+    {
+      "dynamicBody": {
+        "mass": 9000,
+        "size": [14.1, 8.4, 4.2],
+        "centerOfMass": [0, 0, 0],
+        "momentOfInertia": [40000, 90000, 110000]
+      }
+    },
+    {
+      "ialasAircraft": {
+        "analog": "g39",
+        "kind": "gripen",
+        "S": 30,
+        "span": 8.4,
+        "length": 14.1,
+        "maxThrust": 95000,
+        "momentOfInertia": [40000, 90000, 110000]
+      }
+    },
+    { "scenarioIdentity": { "domain": "air", "side": "blue" } }
+  ]
+}

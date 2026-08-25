@@ -1,0 +1,38 @@
+{
+  "components": [
+    { "node": {} },
+    { "motion": {} },
+    { "controlInputs": {} },
+    {
+      "dynamicBody": {
+        "mass": 4200,
+        "size": [15, 4, 4],
+        "centerOfMass": [0.4, 0, 0],
+        "momentOfInertia": [8000, 28000, 24000]
+      }
+    },
+    {
+      "ialasMainRotor": {
+        "name": "main",
+        "blades": 4,
+        "maxRpm": 300,
+        "diskRadius": 6.2,
+        "liftNumber": 0.0135,
+        "positionRelBody": [0.4, 0, -1.7],
+        "orientationRelBody": { "angleDeg": 0, "axis": [0, 1, 0] }
+      }
+    },
+    {
+      "ialasTailRotor": {
+        "name": "tail",
+        "blades": 4,
+        "maxRpm": 1400,
+        "diskRadius": 1.15,
+        "liftNumber": 0.01,
+        "positionRelBody": [-7.4, 0.7, -1.2],
+        "orientationRelBody": { "angleDeg": 90, "axis": [1, 0, 0] }
+      }
+    },
+    { "scenarioIdentity": { "domain": "air", "side": "blue" } }
+  ]
+}
